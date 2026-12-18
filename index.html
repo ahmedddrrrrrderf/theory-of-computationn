@@ -1,0 +1,1549 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TheoryLab | University of Mosul</title>
+
+<style>
+:root {
+    --bg: #f3f6fc;
+    --white: #ffffff;
+    --navy: #263653;
+    --blue: #668ed0;
+    --light-blue: #eaf2ff;
+    --purple: #927acb;
+    --text: #34445e;
+    --muted: #8390a7;
+    --border: #e3eaf4;
+    --green: #24a879;
+    --red: #e45c78;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #263653, #465d88);
+    color: white;
+    padding: 25px 6%;
+    position: relative;
+    overflow: hidden;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 35px solid #ffffff0d;
+    border-radius: 50%;
+    left: -70px;
+    top: -110px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.brand {
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: #a9d8ff;
+}
+
+.course-tag {
+    background: #ffffff18;
+    border: 1px solid #ffffff35;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.university {
+    text-align: center;
+    margin-top: 35px;
+    position: relative;
+    z-index: 1;
+}
+
+.university h1 {
+    font-size: clamp(21px, 4vw, 30px);
+    margin-bottom: 10px;
+}
+
+.university p {
+    color: #d8e4f7;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.instructor {
+    margin-top: 17px;
+    display: inline-block;
+    padding: 9px 20px;
+    border-radius: 10px;
+    background: #ffffff17;
+    color: #e8f2ff;
+}
+
+/* MAIN */
+
+.container {
+    width: 93%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.intro h2 {
+    font-size: 29px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.panel {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    margin-bottom: 22px;
+    box-shadow: 0 7px 25px #344b7010;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.number {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--light-blue);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    font-size: 14px;
+}
+
+/* GRAMMAR */
+
+.grammar-box {
+    background: linear-gradient(135deg, #f2f6ff, #f8f5ff);
+    border: 1px solid #e4e8f7;
+    border-radius: 13px;
+    padding: 20px;
+    direction: ltr;
+    text-align: center;
+    font-size: 21px;
+    line-height: 2;
+    color: #4f6898;
+    font-weight: 600;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 13px;
+    margin-top: 17px;
+}
+
+.info-card {
+    padding: 16px;
+    background: #f8faff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.info-card small {
+    color: var(--muted);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.info-card strong {
+    color: #5576ae;
+    font-size: 15px;
+}
+
+/* INPUT */
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce4f1;
+    background: #fbfcff;
+    border-radius: 11px;
+    font-size: 17px;
+    outline: none;
+    color: var(--navy);
+    transition: .2s;
+}
+
+input {
+    direction: ltr;
+    text-align: left;
+}
+
+input:focus, select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 4px #668ed01a;
+}
+
+.field {
+    margin-bottom: 19px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    border: none;
+    padding: 13px 23px;
+    border-radius: 10px;
+    background: var(--blue);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #668ed044;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.reset-btn {
+    background: #edf0f7;
+    color: #65748c;
+}
+
+.example-btn {
+    background: #eeeafd;
+    color: #7968b0;
+}
+
+/* CLASSIFICATION */
+
+.classification {
+    background: linear-gradient(120deg, #f1f6ff, #f7f4ff);
+    border: 1px solid #e4e7f5;
+    border-radius: 14px;
+    padding: 20px;
+    line-height: 2;
+}
+
+.classification strong {
+    color: #5d78b0;
+}
+
+.explanation {
+    color: #74829b;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* READING */
+
+.reading-box {
+    background: #f7f9fd;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.reading-title {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.tokens {
+    direction: ltr;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.token {
+    padding: 12px 17px;
+    background: white;
+    border: 1px solid #dce5f3;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #57749f;
+    transition: .3s;
+    min-width: 42px;
+}
+
+.token.current {
+    background: #fff;
+    color: #536d9b;
+    border-color: #8faee1;
+    box-shadow: 0 0 12px #7da5e477;
+    transform: scale(1.1);
+}
+
+.token.accepted-token {
+    background: #f2f8ff;
+    border-color: #ffffff;
+    color: #fff;
+    text-shadow: 0 0 7px white, 0 0 17px #8abfff;
+    box-shadow: 0 0 14px #a7caff;
+}
+
+.token.rejected-token {
+    color: #e45c78;
+    background: #fff0f3;
+    border-color: #e45c78;
+    box-shadow: 0 0 13px #e45c7866;
+}
+
+.direction-label {
+    text-align: center;
+    margin-top: 17px;
+    color: #7588a8;
+    font-size: 14px;
+}
+
+.arrow {
+    font-size: 26px;
+    color: var(--purple);
+    display: inline-block;
+    margin: 0 5px;
+    transition: .3s;
+}
+
+.arrow.move {
+    animation: arrowMove .6s ease infinite alternate;
+}
+
+@keyframes arrowMove {
+    from { transform: translateX(-5px); }
+    to { transform: translateX(5px); }
+}
+
+/* TREE */
+
+.tree-area {
+    background: linear-gradient(145deg, #f9fbff, #f5f3ff);
+    border: 1px solid #e5e9f5;
+    border-radius: 15px;
+    padding: 25px 12px;
+    overflow-x: auto;
+    min-height: 170px;
+}
+
+.trees-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.tree-card {
+    text-align: center;
+    min-width: 250px;
+    max-width: 100%;
+}
+
+.tree-card h3 {
+    font-size: 15px;
+    color: #7886a3;
+    margin-bottom: 20px;
+}
+
+.tree {
+    direction: ltr;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: max-content;
+    padding: 10px;
+}
+
+.node {
+    padding: 7px 12px;
+    min-width: 32px;
+    border: 1px solid #a9bad9;
+    background: #e9f0fc;
+    color: #536e9b;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .35s;
+    position: relative;
+    z-index: 1;
+}
+
+.node.white-glow {
+    background: #ffffff;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    text-shadow: 0 0 5px #fff;
+    box-shadow:
+        0 0 8px #fff,
+        0 0 18px #9ccaff,
+        0 0 30px #a9caff;
+    transform: scale(1.12);
+}
+
+.node.red-glow {
+    background: #fff0f3;
+    color: #d94c70;
+    border-color: #e45c78;
+    box-shadow:
+        0 0 8px #e45c78,
+        0 0 20px #e45c7880;
+}
+
+.tree-children {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 25px;
+    position: relative;
+}
+
+.tree-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 0 2px;
+}
+
+.tree-child::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 17px;
+    top: -25px;
+    background: #9aadd0;
+}
+
+.tree-child:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: calc(100% + 10px);
+    top: -9px;
+    left: 50%;
+    background: #9aadd0;
+}
+
+.tree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tree-node > .tree-children {
+    margin-top: 0;
+}
+
+/* RESULT */
+
+.result-box {
+    padding: 22px;
+    border-radius: 13px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 21px;
+    font-weight: bold;
+    background: #f6f8fc;
+    border: 1px solid var(--border);
+}
+
+.result-accepted {
+    color: var(--green);
+}
+
+.result-rejected {
+    color: var(--red);
+}
+
+.symbol {
+    font-size: 29px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.ambiguity-box {
+    margin-bottom: 17px;
+    padding: 15px;
+    border-radius: 11px;
+    background: #f5f3ff;
+    color: #806db5;
+    text-align: center;
+    line-height: 1.9;
+}
+
+/* STEPS */
+
+.step-list {
+    list-style: none;
+    counter-reset: steps;
+}
+
+.step-list li {
+    counter-increment: steps;
+    position: relative;
+    padding: 13px 45px 13px 10px;
+    margin-bottom: 10px;
+    background: #f7f9fd;
+    border-radius: 10px;
+    color: #65748e;
+    line-height: 1.8;
+    animation: appear .5s ease both;
+}
+
+.step-list li::before {
+    content: counter(steps);
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    background: #e5edfc;
+    color: #6282bb;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* STUDENTS */
+
+.students {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.student {
+    background: #f7f9fd;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 16px;
+    text-align: center;
+    color: #5f7396;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    background: #263653;
+    color: #dbe6f7;
+    padding: 28px 15px;
+    text-align: center;
+    line-height: 2;
+    margin-top: 45px;
+}
+
+footer strong {
+    color: #a9d8ff;
+}
+
+@media(max-width:600px) {
+    header {
+        padding: 20px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+    .intro h2 {
+        font-size: 23px;
+    }
+
+    .tree-area {
+        justify-content: flex-start;
+    }
+
+    .tree-card {
+        min-width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-top">
+        <div class="brand">Theory<span>Lab</span></div>
+        <div class="course-tag">Theory of Computation</div>
+    </div>
+
+    <div class="university">
+        <h1>جامعة الموصل</h1>
+        <p>
+            كلية علوم الحاسوب والرياضيات<br>
+            قسم الأمن السيبراني
+        </p>
+
+        <div class="instructor">
+            بإشراف الدكتور: محمد جاجان يونس
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>مختبر النظرية الاحتسابية</h2>
+        <p>
+            منصة تعليمية تفاعلية لتحليل القواعد اللغوية،
+            وتصنيف تشومسكي، وإنشاء أشجار الاشتقاق،
+            واكتشاف الغموض خطوة بخطوة.
+        </p>
+    </section>
+
+    <!-- GRAMMAR -->
+
+    <section class="panel">
+
+        <h3 class="section-title">
+            <span class="number">01</span>
+            قواعد اللغة Grammar Rules
+        </h3>
+
+        <div class="grammar-box">
+            E → E + E<br>
+            E → E * E<br>
+            E → id
+        </div>
+
+        <div class="cards">
+            <div class="info-card">
+                <small>Start Symbol</small>
+                <strong>E</strong>
+            </div>
+
+            <div class="info-card">
+                <small>Grammar Type</small>
+                <strong>Type 2</strong>
+            </div>
+
+            <div class="info-card">
+                <small>Grammar Name</small>
+                <strong>Context-Free Grammar</strong>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- INPUT -->
+
+    <section class="panel">
+
+        <h3 class="section-title">
+            <span class="number">02</span>
+            إدخال الكلمة وتحليلها
+        </h3>
+
+        <div class="field">
+            <label for="word">أدخل التعبير الحسابي:</label>
+            <input
+                id="word"
+                type="text"
+                value="id + id * id"
+                placeholder="id + id * id"
+            >
+        </div>
+
+        <div class="field">
+            <label for="direction">اتجاه القراءة:</label>
+
+            <select id="direction">
+                <option value="ltr">من اليسار إلى اليمين (Left to Right)</option>
+                <option value="rtl">من اليمين إلى اليسار (Right to Left)</option>
+            </select>
+        </div>
+
+        <div class="buttons">
+            <button id="analyzeBtn" onclick="startAnalysis()">
+                ▶ ابدأ التحليل
+            </button>
+
+            <button class="example-btn"
+                onclick="setExample('id + id * id')">
+                مثال غامض
+            </button>
+
+            <button class="example-btn"
+                onclick="setExample('id + id')">
+                مثال غير غامض
+            </button>
+
+            <button class="example-btn"
+                onclick="setExample('id + * id')">
+                مثال مرفوض
+            </button>
+
+            <button class="reset-btn" onclick="resetPage()">
+                إعادة ضبط
+            </button>
+        </div>
+
+    </section>
+
+    <!-- CHOMSKY -->
+
+    <section class="panel hidden" id="classification">
+
+        <h3 class="section-title">
+            <span class="number">03</span>
+            Chomsky Hierarchy
+        </h3>
+
+        <div class="classification">
+            <p><strong>Grammar Type:</strong> Type 2</p>
+            <p><strong>Name:</strong> Context-Free Grammar</p>
+            <p><strong>Start Symbol:</strong> E</p>
+
+            <p class="explanation">
+                السبب: الطرف الأيسر لكل قاعدة يحتوي على رمز
+                غير نهائي واحد فقط، ولذلك تنتمي هذه القواعد
+                إلى النوع الثاني من هرم تشومسكي.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- READING -->
+
+    <section class="panel hidden" id="readingSection">
+
+        <h3 class="section-title">
+            <span class="number">04</span>
+            حركة القراءة وتحليل الرموز
+        </h3>
+
+        <div class="reading-box">
+
+            <div class="reading-title">
+                الرموز التي تتم قراءتها بالتتابع:
+            </div>
+
+            <div class="tokens" id="tokens"></div>
+
+            <div class="direction-label" id="directionLabel">
+                Left to Right
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TREE -->
+
+    <section class="panel hidden" id="treeSection">
+
+        <h3 class="section-title">
+            <span class="number">05</span>
+            Parse Tree Visualization
+        </h3>
+
+        <div class="ambiguity-box" id="ambiguity"></div>
+
+        <div class="tree-area">
+            <div class="trees-container" id="trees"></div>
+        </div>
+
+        <div class="result-box" id="result"></div>
+
+    </section>
+
+    <!-- STEPS -->
+
+    <section class="panel hidden" id="stepsSection">
+
+        <h3 class="section-title">
+            <span class="number">06</span>
+            خطوات تنفيذ الحل
+        </h3>
+
+        <ol class="step-list" id="steps"></ol>
+
+    </section>
+
+    <!-- STUDENTS -->
+
+    <section class="panel">
+
+        <h3 class="section-title">
+            <span class="number">07</span>
+            إعداد الطلاب
+        </h3>
+
+        <div class="students">
+
+            <div class="student">أحمد حمادي</div>
+            <div class="student">عواد صالح</div>
+            <div class="student">حسام صالح</div>
+            <div class="student">مهدي حبيب إسماعيل</div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <strong>TheoryLab</strong><br>
+    جامعة الموصل – كلية علوم الحاسوب والرياضيات<br>
+    بإشراف الدكتور محمد جاجان يونس<br>
+    Theory of Computation | 2026
+</footer>
+
+
+<script>
+
+// =====================================
+// 1. المتغيرات الأساسية
+// =====================================
+
+let busy = false;
+let runId = 0;
+
+
+// =====================================
+// 2. تقسيم الكلمة إلى Tokens
+// =====================================
+
+function tokenize(input) {
+
+    const clean = input.replace(/\s+/g, "");
+
+    if (!clean) return null;
+
+    const tokens = clean.match(/id|[+*]/g);
+
+    if (!tokens || tokens.join("") !== clean) {
+        return null;
+    }
+
+    return tokens;
+}
+
+
+// =====================================
+// 3. تحليل Grammar وإنشاء الأشجار
+// =====================================
+
+function parseExpression(tokens) {
+
+    const memo = new Map();
+
+    function parse(start, end) {
+
+        const key = start + ":" + end;
+
+        if (memo.has(key)) {
+            return memo.get(key);
+        }
+
+        const results = [];
+
+        // حالة الرمز id
+        if (
+            end - start === 1 &&
+            tokens[start] === "id"
+        ) {
+
+            results.push({
+                label: "E",
+                children: [
+                    {
+                        label: "id",
+                        children: []
+                    }
+                ]
+            });
+
+            memo.set(key, results);
+
+            return results;
+        }
+
+        // تجربة جميع مواقع العمليات
+        for (
+            let i = start + 1;
+            i < end - 1;
+            i += 2
+        ) {
+
+            const operator = tokens[i];
+
+            if (
+                operator !== "+" &&
+                operator !== "*"
+            ) {
+                continue;
+            }
+
+            const leftTrees = parse(start, i);
+            const rightTrees = parse(i + 1, end);
+
+            for (const left of leftTrees) {
+
+                for (const right of rightTrees) {
+
+                    results.push({
+                        label: "E",
+                        children: [
+                            left,
+                            {
+                                label: operator,
+                                children: []
+                            },
+                            right
+                        ]
+                    });
+
+                    // منع إنشاء عدد ضخم من الأشجار
+                    if (results.length >= 50) break;
+                }
+
+                if (results.length >= 50) break;
+            }
+        }
+
+        memo.set(key, results);
+
+        return results;
+    }
+
+    return parse(0, tokens.length);
+}
+
+
+// =====================================
+// 4. رسم الشجرة
+// =====================================
+
+function renderNode(tree) {
+
+    const wrapper = document.createElement("div");
+    wrapper.className = "tree-node";
+
+    const node = document.createElement("span");
+
+    node.className = "node";
+    node.textContent = tree.label;
+
+    wrapper.appendChild(node);
+
+    if (tree.children && tree.children.length > 0) {
+
+        const children = document.createElement("div");
+
+        children.className = "tree-children";
+
+        tree.children.forEach(child => {
+
+            const childWrapper = document.createElement("div");
+
+            childWrapper.className = "tree-child";
+
+            childWrapper.appendChild(renderNode(child));
+
+            children.appendChild(childWrapper);
+
+        });
+
+        wrapper.appendChild(children);
+    }
+
+    return wrapper;
+}
+
+
+// =====================================
+// 5. إظهار الأشجار
+// =====================================
+
+function displayTrees(parsedTrees) {
+
+    const container = document.getElementById("trees");
+
+    container.innerHTML = "";
+
+    parsedTrees.forEach((tree, index) => {
+
+        const card = document.createElement("div");
+
+        card.className = "tree-card";
+
+        const title = document.createElement("h3");
+
+        title.textContent =
+            "Parse Tree " + (index + 1);
+
+        card.appendChild(title);
+
+        card.appendChild(renderNode(tree));
+
+        container.appendChild(card);
+    });
+}
+
+
+// =====================================
+// 6. إظهار الرموز واتجاه القراءة
+// =====================================
+
+function displayTokens(tokens, direction) {
+
+    const container = document.getElementById("tokens");
+
+    container.innerHTML = "";
+
+    tokens.forEach((token, index) => {
+
+        const element = document.createElement("span");
+
+        element.className = "token";
+        element.textContent = token;
+        element.dataset.index = index;
+
+        container.appendChild(element);
+
+    });
+
+    const label = document.getElementById("directionLabel");
+
+    label.textContent = direction === "ltr"
+        ? "← Reading from Left to Right"
+        : "Reading from Right to Left →";
+}
+
+
+// =====================================
+// 7. الانتظار بين الخطوات
+// =====================================
+
+function sleep(ms, id) {
+
+    return new Promise(resolve => {
+
+        setTimeout(() => {
+
+            resolve(id === runId);
+
+        }, ms);
+
+    });
+}
+
+
+// =====================================
+// 8. تحريك القراءة بالتتابع
+// =====================================
+
+async function animateReading(tokens, direction, valid, id) {
+
+    const elements = Array.from(
+        document.querySelectorAll(".token")
+    );
+
+    const order = elements.map((element, index) => index);
+
+    if (direction === "rtl") {
+        order.reverse();
+    }
+
+    for (const index of order) {
+
+        if (id !== runId) return;
+
+        const element = elements[index];
+
+        element.classList.add("current");
+
+        const arrow = document.createElement("span");
+
+        arrow.className = "arrow move";
+
+        arrow.textContent =
+            direction === "ltr" ? "→" : "←";
+
+        element.before(arrow);
+
+        const completed = await sleep(650, id);
+
+        arrow.remove();
+
+        if (!completed) return;
+
+        element.classList.remove("current");
+
+        element.classList.add(
+            valid ? "accepted-token" : "rejected-token"
+        );
+
+    }
+}
+
+
+// =====================================
+// 9. تحريك إضاءة الشجرة
+// =====================================
+
+async function animateTree(valid, id) {
+
+    const nodes = Array.from(
+        document.querySelectorAll("#trees .node")
+    );
+
+    for (const node of nodes) {
+
+        if (id !== runId) return;
+
+        node.classList.add(
+            valid ? "white-glow" : "red-glow"
+        );
+
+        const completed = await sleep(400, id);
+
+        if (!completed) return;
+    }
+}
+
+
+// =====================================
+// 10. إظهار خطوات الحل
+// =====================================
+
+function addStep(text) {
+
+    const list = document.getElementById("steps");
+
+    const item = document.createElement("li");
+
+    item.textContent = text;
+
+    list.appendChild(item);
+}
+
+
+// =====================================
+// 11. اختيار مثال
+// =====================================
+
+function setExample(value) {
+
+    if (busy) return;
+
+    document.getElementById("word").value = value;
+
+    startAnalysis();
+}
+
+
+// =====================================
+// 12. تشغيل التحليل
+// =====================================
+
+async function startAnalysis() {
+
+    if (busy) return;
+
+    busy = true;
+
+    const id = ++runId;
+
+    const button = document.getElementById("analyzeBtn");
+
+    button.disabled = true;
+
+    const input = document.getElementById("word").value.trim();
+
+    const direction = document.getElementById("direction").value;
+
+    const tokens = tokenize(input);
+
+    const sections = [
+        "classification",
+        "readingSection",
+        "treeSection",
+        "stepsSection"
+    ];
+
+    sections.forEach(section => {
+
+        document.getElementById(section)
+            .classList.remove("hidden");
+
+    });
+
+    document.getElementById("trees").innerHTML = "";
+    document.getElementById("steps").innerHTML = "";
+    document.getElementById("ambiguity").textContent = "";
+    document.getElementById("result").textContent = "";
+
+    if (!tokens) {
+
+        showInvalid(input);
+
+        busy = false;
+        button.disabled = false;
+
+        return;
+    }
+
+    const parsedTrees = parseExpression(tokens);
+
+    const valid = parsedTrees.length > 0;
+
+    // الخطوة الأولى
+    addStep("تم استقبال الكلمة وتقسيمها إلى Tokens.");
+
+    displayTokens(tokens, direction);
+
+    const readComplete = await animateReading(
+        tokens,
+        direction,
+        valid,
+        id
+    );
+
+    if (!readComplete || id !== runId) {
+        busy = false;
+        button.disabled = false;
+        return;
+    }
+
+    // الخطوة الثانية
+    addStep(
+        "تم فحص ترتيب الرموز ومطابقتها مع قواعد Grammar."
+    );
+
+    await sleep(500, id);
+
+    if (id !== runId) return;
+
+    // الخطوة الثالثة
+    if (valid) {
+
+        addStep(
+            "تم العثور على اشتقاق صحيح للكلمة."
+        );
+
+        addStep(
+            "بدأ إنشاء أشجار الاشتقاق الممكنة."
+        );
+
+        displayTrees(parsedTrees);
+
+        await animateTree(true, id);
+
+        if (id !== runId) return;
+
+        // اكتشاف الغموض
+        if (parsedTrees.length > 1) {
+
+            document.getElementById("ambiguity").textContent =
+                "Ambiguous Grammar: تم العثور على أكثر من شجرة اشتقاق مختلفة للكلمة نفسها.";
+
+            addStep(
+                "تم اكتشاف الغموض: الكلمة لها أكثر من شجرة اشتقاق."
+            );
+
+        } else {
+
+            document.getElementById("ambiguity").textContent =
+                "Single Parse Tree: تم العثور على شجرة اشتقاق واحدة لهذه الكلمة.";
+
+            addStep(
+                "لم يتم اكتشاف أكثر من شجرة لهذه الكلمة."
+            );
+        }
+
+        showResult(input, true);
+
+        addStep(
+            "النتيجة النهائية: الكلمة مقبولة وفق القواعد."
+        );
+
+    } else {
+
+        addStep(
+            "لم يتم العثور على اشتقاق صحيح للكلمة."
+        );
+
+        showInvalidTree(tokens);
+
+        await animateTree(false, id);
+
+        if (id !== runId) return;
+
+        document.getElementById("ambiguity").textContent =
+            "No Valid Derivation: لا توجد شجرة اشتقاق صحيحة للكلمة.";
+
+        showResult(input, false);
+
+        addStep(
+            "النتيجة النهائية: الكلمة مرفوضة وفق القواعد."
+        );
+    }
+
+    busy = false;
+
+    button.disabled = false;
+}
+
+
+// =====================================
+// 13. عرض الشجرة التوضيحية للمرفوض
+// =====================================
+
+function showInvalidTree(tokens) {
+
+    const container = document.getElementById("trees");
+
+    container.innerHTML = "";
+
+    const card = document.createElement("div");
+
+    card.className = "tree-card";
+
+    const title = document.createElement("h3");
+
+    title.textContent = "Rejected Expression";
+
+    card.appendChild(title);
+
+    const root = document.createElement("div");
+
+    root.className = "tree-node";
+
+    const rootNode = document.createElement("span");
+
+    rootNode.className = "node";
+
+    rootNode.textContent = "Invalid";
+
+    root.appendChild(rootNode);
+
+    const children = document.createElement("div");
+
+    children.className = "tree-children";
+
+    tokens.forEach(token => {
+
+        const child = document.createElement("div");
+
+        child.className = "tree-child";
+
+        const node = document.createElement("span");
+
+        node.className = "node";
+
+        node.textContent = token;
+
+        child.appendChild(node);
+
+        children.appendChild(child);
+    });
+
+    root.appendChild(children);
+
+    card.appendChild(root);
+
+    container.appendChild(card);
+}
+
+
+// =====================================
+// 14. عرض النتيجة النهائية
+// =====================================
+
+function showResult(word, valid) {
+
+    const result = document.getElementById("result");
+
+    if (valid) {
+
+        result.className = "result-box result-accepted";
+
+        result.innerHTML = "";
+
+        const text = document.createElement("span");
+
+        text.textContent = word + " — مقبولة";
+
+        const symbol = document.createElement("span");
+
+        symbol.className = "symbol";
+        symbol.textContent = "✓";
+
+        result.append(text, symbol);
+
+    } else {
+
+        result.className = "result-box result-rejected";
+
+        result.innerHTML = "";
+
+        const text = document.createElement("span");
+
+        text.textContent = word + " — مرفوضة";
+
+        const symbol = document.createElement("span");
+
+        symbol.className = "symbol";
+        symbol.textContent = "✕";
+
+        result.append(text, symbol);
+    }
+}
+
+
+// =====================================
+// 15. الإدخال غير الصحيح
+// =====================================
+
+function showInvalid(input) {
+
+    document.getElementById("trees").innerHTML = "";
+
+    displayTokens([], "ltr");
+
+    showInvalidTree(
+        input.split(/\s+/).filter(Boolean)
+    );
+
+    document.getElementById("ambiguity").textContent =
+        "Invalid Input: صيغة الإدخال غير مدعومة.";
+
+    showResult(input, false);
+
+    addStep(
+        "الإدخال غير صحيح أو يحتوي على رموز غير مدعومة."
+    );
+
+    document.getElementById("stepsSection")
+        .classList.remove("hidden");
+
+    document.getElementById("treeSection")
+        .classList.remove("hidden");
+
+}
+
+
+// =====================================
+// 16. إعادة ضبط الموقع
+// =====================================
+
+function resetPage() {
+
+    if (busy) return;
+
+    runId++;
+
+    document.getElementById("word").value =
+        "id + id * id";
+
+    document.getElementById("direction").value = "ltr";
+
+    [
+        "classification",
+        "readingSection",
+        "treeSection",
+        "stepsSection"
+    ].forEach(id => {
+
+        document.getElementById(id)
+            .classList.add("hidden");
+
+    });
+
+    document.getElementById("tokens").innerHTML = "";
+    document.getElementById("trees").innerHTML = "";
+    document.getElementById("steps").innerHTML = "";
+    document.getElementById("result").innerHTML = "";
+
+}
+
+</script>
+
+</body>
+</html>
